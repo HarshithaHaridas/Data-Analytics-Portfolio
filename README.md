@@ -15,7 +15,7 @@ August, 2025
 Performed TOFU-MOFU-BOFU funnel analysis in Looker Studio using Google Analytics to track acquisition, engagement and purchases.
 Generated insights on traffic, segments, and funnel drop-offs, recommending actions to boost conversions and revenue.
 
-3)ETL-Driven Supermarket Sales Insights with Python & Power Query Editor
+3) ETL-Driven Supermarket Sales Insights with Python & Power Query Editor
 March, 2025
 Applied Power Query to streamline ETL processes, ensuring high data quality and structured outputs.
 Designed visual analytics using Python (numpy, pandas, matplotlib, seaborn) to support strategic decisions in sales, marketing, and operations.
